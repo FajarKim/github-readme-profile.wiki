@@ -37,11 +37,6 @@ Report security vulnerabilities by emailing the GitHub Readme Profile team at:
 
 [![Mail](https://custom-icon-badges.demolab.com/badge/Mail-fajarrkim%40gmail.com-blue?s&labelColor=302d41&color=b7bdf8&logoColor=d9e0ee&style=for-the-badge&logo=mail)](mailto:fajarrkim@gmail.com)
 
-## Used
-
-Thanks to the GitHub Readme Profile users listed below:
-- Md Ariful Islam ([@ariful305](https://github.com/ariful305))
-
 ## Contributing
 
 If you'd like to contribute to GitHub Readme Profile, please follow the [Contribution Guidelines](CONTRIBUTING.md).
